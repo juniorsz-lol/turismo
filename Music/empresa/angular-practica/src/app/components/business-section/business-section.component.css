@@ -1,0 +1,169 @@
+.business-section {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(52, 211, 153, 0.05));
+  padding: 4rem 0;
+}
+
+.business-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.business-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.2rem;
+  line-height: 1.2;
+}
+
+.business-text p {
+  color: #b0b0c0;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.business-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.check {
+  color: #10b981;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.business-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Grid de imágenes */
+.business-image {
+  width: 100%;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.grid-item {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  aspect-ratio: 1/1;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.grid-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(16, 185, 129, 0.3);
+}
+
+.grid-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+.grid-item:hover .grid-image {
+  transform: scale(1.1);
+}
+
+.image-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  color: white;
+  padding: 1.5rem 0.5rem 0.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+  letter-spacing: 1px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.grid-item:hover .image-label {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .business-text h2 {
+    font-size: 2.2rem;
+  }
+  
+  .image-label {
+    font-size: 0.8rem;
+    padding: 1rem 0.3rem 0.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .business-section {
+    padding: 3rem 0;
+  }
+
+  .business-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .business-text h2 {
+    font-size: 2rem;
+  }
+
+  .business-features {
+    grid-template-columns: 1fr;
+  }
+
+  .business-buttons {
+    flex-direction: column;
+  }
+  
+  .image-grid {
+    gap: 0.8rem;
+  }
+  
+  .image-label {
+    opacity: 1;
+    transform: translateY(0);
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+    font-size: 0.75rem;
+    padding: 1rem 0.3rem 0.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .business-text h2 {
+    font-size: 1.8rem;
+  }
+  
+  .business-text p {
+    font-size: 0.95rem;
+  }
+  
+  .image-label {
+    font-size: 0.7rem;
+    padding: 0.8rem 0.2rem 0.2rem;
+  }
+}

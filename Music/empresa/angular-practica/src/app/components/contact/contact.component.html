@@ -1,0 +1,56 @@
+<section id="contacto" class="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-subtitle">CONTACTO</span>
+        <h2>Transformamos ideas en soluciones digitales innovadoras</h2>
+        <p>Impulsamos el éxito de tu negocio con tecnología de vanguardia.</p>
+        
+        <div class="contact-details">
+          <div class="contact-item" *ngFor="let item of contactInfo">
+            <span class="contact-icon">{{ item.icon }}</span>
+            <span>{{ item.text }}</span>
+          </div>
+        </div>
+      </div>
+      
+      <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" class="contact-form">
+        <div class="form-group">
+          <input 
+            type="text" 
+            name="nombre" 
+            ngModel 
+            placeholder="Nombre completo"
+            required>
+        </div>
+        <div class="form-group">
+          <input 
+            type="email" 
+            name="email" 
+            ngModel 
+            placeholder="Correo electrónico"
+            required 
+            email>
+        </div>
+        <div class="form-group">
+          <input 
+            type="text" 
+            name="empresa" 
+            ngModel 
+            placeholder="Empresa">
+        </div>
+        <div class="form-group">
+          <textarea 
+            name="mensaje" 
+            ngModel 
+            rows="4" 
+            placeholder="Cuéntanos sobre tu proyecto"
+            required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Enviar mensaje ✈️
+        </button>
+      </form>
+    </div>
+  </div>
+</section>

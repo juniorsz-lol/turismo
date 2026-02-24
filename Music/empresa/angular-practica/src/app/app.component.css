@@ -1,0 +1,16 @@
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(135deg, #10b981, #34d399);
+  z-index: 1001;
+  transform-origin: 0%;
+  animation: progress-animation 1s ease-out;
+}
+
+@keyframes progress-animation {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}

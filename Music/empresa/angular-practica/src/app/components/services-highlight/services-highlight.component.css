@@ -1,0 +1,119 @@
+/* ============================= */
+/* SERVICES HIGHLIGHT SECTION */
+/* ============================= */
+
+.services-highlight {
+  background: rgba(20, 20, 31, 0.5);
+  padding: 4rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Header alineado izquierda */
+.section-header.left-align {
+  text-align: left;
+  max-width: 800px;
+  margin: 0 0 3rem 0;
+}
+
+.section-header.left-align .section-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.section-header.left-align .section-description {
+  max-width: 600px;
+  margin-left: 0;
+}
+
+/* Botones */
+.section-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* ============================= */
+/* GRID SERVICIOS */
+/* ============================= */
+
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.highlight-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-10px);
+  border-color: #10b981;
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.1);
+}
+
+.service-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  color: #10b981;
+}
+
+.highlight-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.highlight-card p {
+  color: #b0b0c0;
+  font-size: 0.95rem;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 1024px) {
+  .section-header.left-align .section-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-highlight {
+    padding: 3rem 0;
+  }
+
+  .section-header.left-align {
+    text-align: center;
+  }
+
+  .section-header.left-align .section-description {
+    margin: 0 auto;
+  }
+
+  .section-buttons {
+    justify-content: center;
+  }
+
+  .highlight-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-buttons {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .section-header.left-align .section-title {
+    font-size: 1.8rem;
+  }
+}

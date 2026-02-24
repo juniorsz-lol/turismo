@@ -1,0 +1,32 @@
+<section class="business-section">
+  <div class="container">
+    <div class="business-content">
+      <div class="business-text">
+        <h2>Potenciamos tu Negocio con <span class="gradient-text">Tecnología Moderna</span></h2>
+        <p>Automatización, sistemas a medida y soluciones modernas que optimizan procesos y mejoran resultados.</p>
+        
+        <div class="business-features">
+          <div class="feature" *ngFor="let feature of features">
+            <span class="check">✓</span>
+            <span>{{ feature }}</span>
+          </div>
+        </div>
+        
+        <div class="business-buttons">
+          <a href="#servicios" class="btn btn-primary">Nuestros Servicios</a>
+          <a href="#productos" class="btn btn-outline">Ver Productos →</a>
+        </div>
+      </div>
+      
+      <!-- ELIMINADO: Logo animado ya no está aquí -->
+      <div class="business-image">
+        <div class="image-grid">
+          <img src="assets/img/inovacion.jpg" alt="Innovación" class="grid-image">
+          <img src="assets/img/mordeno.jpg" alt="Moderno" class="grid-image">
+          <img src="assets/img/mundo.jpg" alt="Mundo" class="grid-image">
+          <img src="assets/img/sala.jpg" alt="Sala" class="grid-image">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

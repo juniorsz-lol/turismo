@@ -1,0 +1,28 @@
+<section class="services-highlight">
+  <div class="container">
+
+    <!-- SOLO TEXTO, SIN LOGO -->
+    <div class="section-header left-align">
+      <span class="section-subtitle">NUESTRO ENFOQUE</span>
+      <h2 class="section-title">Creamos Software que Escala</h2>
+      <p class="section-description">
+        Desarrollamos aplicaciones web, móviles y cloud robustas, seguras y listas para crecer a largo plazo.
+      </p>
+
+      <div class="section-buttons">
+        <a href="#servicios" class="btn btn-primary">Nuestros Servicios →</a>
+        <a href="#productos" class="btn btn-outline">Ver Productos →</a>
+      </div>
+    </div>
+
+    <!-- GRID DE SERVICIOS -->
+    <div class="highlight-grid">
+      <div class="highlight-card" *ngFor="let service of services; let i = index">
+        <div class="service-icon">{{ service.icon }}</div>
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.description }}</p>
+      </div>
+    </div>
+
+  </div>
+</section>

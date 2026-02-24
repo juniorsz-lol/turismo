@@ -1,0 +1,53 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <!-- Logo animado en el footer -->
+        <div class="footer-logo">
+          <app-animated-logo 
+            [size]="60" 
+            [showText]="false" 
+            [animate]="true">
+          </app-animated-logo>
+          <div class="footer-brand-text">
+            <h2>VAIXS</h2>
+            <span>VIRTUAL SOLUTIONS</span>
+          </div>
+        </div>
+        <p>Transformamos ideas en soluciones digitales innovadoras que impulsan el éxito de tu negocio.</p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Enlaces Rápidos</h4>
+        <ul>
+          <li *ngFor="let link of quickLinks">
+            <a [href]="'#' + link.toLowerCase()">{{ link }}</a>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Servicios</h4>
+        <ul>
+          <li *ngFor="let service of services">
+            <a href="#servicios">{{ service }}</a>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <ul>
+          <li *ngFor="let item of contactInfo">
+            <span class="contact-icon">{{ item.icon }}</span>
+            {{ item.text }}
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© {{ currentYear }} Vaixs Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>

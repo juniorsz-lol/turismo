@@ -1,0 +1,91 @@
+<section id="productos" class="products">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">NUESTRAS SOLUCIONES</span>
+      <h2 class="section-title">Productos que Aceleran tu Transformación Digital</h2>
+      <p class="section-description">
+        Soluciones de software listas para usar que aceleran la transformación digital de tu empresa
+      </p>
+    </div>
+
+    <div class="products-grid">
+      <!-- Vaixs Torneos -->
+      <div class="product-card">
+        <div class="product-header">
+          <h3>Vaixs Torneos</h3>
+          <span class="product-tag">Plataforma de gestión deportiva</span>
+        </div>
+        <div class="product-body">
+          <p>Sistema de gestión de torneos deportivos que facilita la organización, programación, seguimiento, acreditación de equipos y jugadores.</p>
+          <div class="use-cases">
+            <span class="use-case" *ngFor="let item of torneoUseCases">{{ item }}</span>
+          </div>
+          <a href="#" class="btn btn-outline btn-small">Más Información →</a>
+        </div>
+      </div>
+
+      <!-- Vaixs Eventos -->
+      <div class="product-card large">
+        <div class="product-header">
+          <h3>Vaixs Eventos</h3>
+          <span class="product-tag">Gestión de eventos</span>
+        </div>
+        <div class="product-body">
+          <p>Plataforma para gestión de eventos con control de asistentes, inscripciones, venta de entradas y reportes.</p>
+          
+          <div class="features-list">
+            <span *ngFor="let feature of eventoFeatures">
+              <span class="check">✓</span> {{ feature }}
+            </span>
+          </div>
+
+          <!-- Dashboard Preview -->
+          <div class="dashboard-preview">
+            <div class="stats-row">
+              <div class="stat-box" *ngFor="let stat of stats">
+                <span class="stat-value">{{ stat.value }}</span>
+                <span>{{ stat.label }}</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn-primary btn-small">Más Información →</a>
+        </div>
+      </div>
+
+      <!-- Sistema de Ventas -->
+      <div class="product-card">
+        <div class="product-header">
+          <h3>Sistema de Ventas</h3>
+          <span class="product-tag">Gestión empresarial</span>
+        </div>
+        <div class="product-body">
+          <p>Herramienta de gestión empresarial para controlar procesos, reportes y operaciones en una sola plataforma.</p>
+
+          <div class="features-list">
+            <span *ngFor="let feature of ventasFeatures">
+              <span class="check">✓</span> {{ feature }}
+            </span>
+          </div>
+
+          <!-- Chart Preview -->
+          <div class="chart-preview">
+            <div class="chart-bars">
+              <div class="bar" *ngFor="let height of chartBars" [style.height.px]="height"></div>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn-outline btn-small">Más Información →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Clients Section -->
+    <div class="clients-section">
+      <h3>Algunos de nuestros clientes</h3>
+      <div class="clients-grid">
+        <span class="client" *ngFor="let client of clients">{{ client }}</span>
+      </div>
+    </div>
+  </div>
+</section>
